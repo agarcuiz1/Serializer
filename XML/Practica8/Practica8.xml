@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE panelVuelos [
+
+    <!-- Estructura general: aeropuerto, vuelos, fecha -->
+    <!ELEMENT panelVuelos (aeropuerto, vuelos, fecha)>
+
+    <!ELEMENT aeropuerto (#PCDATA)>
+    <!ELEMENT fecha (#PCDATA)>
+
+    <!-- Lista de vuelos: al menos uno -->
+    <!ELEMENT vuelos (vuelo+)>
+
+    <!-- Cada vuelo debe contener: diario?, origen, destino, horaSalida, horaLlegada -->
+    <!ELEMENT vuelo (diario?, origen, destino, horaSalida, horaLlegada)>
+
+    <!-- Elemento vacío para indicar vuelo diario -->
+    <!ELEMENT diario EMPTY>
+
+    <!ELEMENT origen (#PCDATA)>
+    <!ELEMENT destino (#PCDATA)>
+    <!ELEMENT horaSalida (#PCDATA)>
+    <!ELEMENT horaLlegada (#PCDATA)>
+
+    <!-- Atributos:
+         - código: ID → único y obligatorio
+         - estado: enumeración con valor por defecto E
+    -->
+    <!ATTLIST vuelo
+        codigo ID #REQUIRED
+        estado (C | E | R) "E"
+    >
+]>
+
+<panelVuelos>
+    <aeropuerto>JFK International Airport</aeropuerto>
+
+    <vuelos>
+
+        <vuelo codigo="V22" estado="R">
+            <diario/>
+            <origen>New York</origen>
+            <destino>Chicago</destino>
+            <horaSalida>9:30</horaSalida>
+            <horaLlegada>11:30</horaLlegada>
+        </vuelo>
+
+        <vuelo codigo="V23" estado="C">
+            <!-- NO aparece <diario/> porque no es diario -->
+            <origen>New York</origen>
+            <destino>Miami</destino>
+            <horaSalida>10:15</horaSalida>
+            <horaLlegada>11:15</horaLlegada>
+        </vuelo>
+
+    </vuelos>
+
+    <fecha>21/01/2026</fecha>
+</panelVuelos>

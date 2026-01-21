@@ -1,0 +1,4 @@
+<!DOCTYPE libro [
+  <!ELEMENT libro EMPTY>
+  <!ATTLIST libro autor CDATA #REQUIRED>
+]>

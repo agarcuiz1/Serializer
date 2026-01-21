@@ -1,0 +1,11 @@
+<?xml version="1.1" encoding="UTF-8"?>
+<persona sexo="hombre" id="ricky"> <!-- Esto en una atributo -->
+<nombre>Ricky Martin</nombre> <!-- Es una etiqueta -->
+<email>ricky@puerto-rico.com</email> <!-- Es una etiqueta -->
+<relacion amigo-de="leatitia"> <!-- Es un atributo -->
+</persona> <!-- Es una etiqueta -->
+
+<!-- TEST -->
+<!-- Pregunta 1: Opción B - El XML es un derivado del SGML -->
+<!-- Pregunta 2: Opción C - <persona nombre="Pablo"/> -->
+<!-- Pregunta 3: Opción C - Escribir un contenido que no va a ser interpretado como XML sino como texto -->

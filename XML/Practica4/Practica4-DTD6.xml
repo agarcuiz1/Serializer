@@ -1,0 +1,9 @@
+<fútbol>
+  <jugador nombre="Alfredo Di Stéfano" codigo="ads"/>
+  <jugador nombre="Edison Arantes do Nascimento" codigo="ean" />
+  <jugador nombre="Diego Armando Maradona" codigo="dam" />
+  <jugador nombre="Johan Cruyff" codigo="jc" />
+
+  <equipo nombre="Società Sportiva Calcio Napoli" jugadores="dam" />
+  <equipo nombre="Fútbol Club Barcelona" jugadores="jc dam" />
+</fútbol>

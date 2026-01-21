@@ -1,0 +1,65 @@
+<!-- Ejercicio 1 - Deportistas -->
+
+<?xml version="1.1" encoding="UTF-8"?>
+<deportistas>
+  <deportista>
+    <deporte>Atletismo</deporte>
+    <nombre>Jesse Owens</nombre>
+  </deportista>
+
+  <deportista>
+    <deporte>Natación</deporte>
+    <nombre>Mark Spitz</nombre>
+  </deportista>
+</deportistas>
+
+<!-- Ejercicio 2 - Películas -->
+<?xml version="1.1" encoding="UTF-8"?>
+<texto>
+  <Titulo>XML explicado a los niños</Titulo>
+  <párrafo>El <abreviatura>XML</abreviatura> define cómo crear
+  lenguajes de marcas.</párrafo>
+  <párrafo>Las marcas se añaden a un documento de texto
+  para añadir información.</párrafo>
+  <url>http://www.example.org</url>
+</texto>
+
+<!-- Ejercicio 3 - Información Geográfica -->
+<?xml version="1.1" encoding="UTF-8"?>
+<geografia_mundial>
+  <pais>
+    <nombre>España</nombre>
+    <continente>Europa</continente>
+    <capital>Madrid</capital>
+  </pais>
+</geografia_mundial>
+
+<!-- Ejercicio 4 - Programas -->
+<?xml version="1.1" encoding="UTF-8"?>
+<programas>
+  <programa nombre="Firefox" licencia1="GPL" licencia2="MPL" />
+  <programa nombre="LibreOffice" licencia="LGPL" />
+  <programa nombre="Inkscape" licencia="GPL" />
+</programas>
+
+
+<!-- Ejercicio 5 - Mundiales de Futbol -->
+<?xml version="1.1" encoding="UTF-8"?>
+<mundiales-de-futbol>
+  <mundial>
+    <pais>España</pais>
+    <anio>1982</anio>
+  </mundial>
+</mundiales-de-futbol>
+
+<!-- Ejercicio 6 - Medios de transporte -->
+<?xml version="1.1" encoding="UTF-8"?>
+<mediosDeTransporte>
+  <bicicleta velocidad="v&lt;100km/h" />
+  <patinete velocidad_maxima="50 km/h" />
+</mediosDeTransporte>
+
+
+
+
+

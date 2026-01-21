@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tabla>
+    <fila descripcion="IBM da a conocer el PC.">
+        <dia>12</dia>
+        <mes>8</mes>
+        <anio>1981</anio>
+    </fila>
+
+    <fila descripcion="Se funda Google.">
+        <dia>4</dia>
+        <mes>9</mes>
+        <anio>1998</anio>
+    </fila>
+
+    <fila descripcion="Se funda Facebook.">
+        <dia>4</dia>
+        <mes>2</mes>
+        <anio>2004</anio>
+    </fila>
+</tabla>
